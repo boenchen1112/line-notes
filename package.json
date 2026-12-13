@@ -1,0 +1,18 @@
+{
+  "name": "line-notes",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Read-only export of LINE group Notes as JSON (unofficial endpoints)",
+  "bin": {
+    "line-notes": "bin/line-notes.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "smoke": "node scripts/smoke.js",
+    "token-scan": "node scripts/token-scan.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

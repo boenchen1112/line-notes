@@ -1,0 +1,140 @@
+{
+  "code": 0,
+  "message": "success",
+  "result": {
+    "homeInfo": {
+      "postCount": 4,
+      "groupHome": {
+        "name": "Synthetic Group"
+      }
+    },
+    "feeds": [
+      {
+        "post": {
+          "userInfo": {
+            "mid": "u_alice",
+            "nickname": "Alice Fake"
+          },
+          "postInfo": {
+            "postId": "1000000000000000004",
+            "createdTime": 1765600000000,
+            "updatedTime": 1765603600000,
+            "commentCount": 2
+          },
+          "contents": {
+            "text": "Hello mixed",
+            "media": [
+              {
+                "width": 640,
+                "height": 480,
+                "size": 12345,
+                "objectId": "obj_mixed_1",
+                "postId": 1000000000000000000,
+                "serviceName": "privnote",
+                "obsNamespace": "post",
+                "type": "PHOTO"
+              }
+            ]
+          },
+          "additionalContents": {
+            "title": "Fake Doc",
+            "main": "A fake description",
+            "sub": "example.com",
+            "url": {
+              "type": "EXTERNAL",
+              "targetUrl": "https://example.com/doc"
+            }
+          },
+          "comments": [
+            {
+              "commentId": "c1",
+              "commentText": "First!",
+              "userInfo": {
+                "mid": "u_bob",
+                "nickname": "Bob Fake"
+              },
+              "createdTime": 1765600060000
+            },
+            {
+              "commentId": "c2",
+              "commentText": "Second",
+              "userInfo": {
+                "mid": "u_carol",
+                "nickname": "Carol Fake"
+              },
+              "createdTime": 1765600120000
+            }
+          ]
+        }
+      },
+      {
+        "post": {
+          "userInfo": {
+            "mid": "u_alice",
+            "nickname": "Alice Fake"
+          },
+          "postInfo": {
+            "postId": "1000000000000000003",
+            "createdTime": 1765500000000,
+            "updatedTime": 1765500000000,
+            "commentCount": 0
+          },
+          "contents": {
+            "text": "Text only"
+          }
+        }
+      },
+      {
+        "post": {
+          "userInfo": {
+            "mid": "u_bob",
+            "nickname": "Bob Fake"
+          },
+          "postInfo": {
+            "postId": "1000000000000000002",
+            "createdTime": 1765400000000,
+            "updatedTime": 1765400000000,
+            "commentCount": 0
+          },
+          "contents": {
+            "media": [
+              {
+                "width": 100,
+                "height": 200,
+                "size": 999,
+                "objectId": "obj_photo_1",
+                "postId": 1000000000000000000,
+                "serviceName": "privnote",
+                "obsNamespace": "post"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "post": {
+          "userInfo": {
+            "mid": "u_bob",
+            "nickname": "Bob Fake"
+          },
+          "postInfo": {
+            "postId": "1000000000000000001",
+            "createdTime": 1765300000000,
+            "updatedTime": 1765300000000,
+            "commentCount": 0
+          },
+          "contents": {
+            "text": "See link"
+          },
+          "additionalContents": {
+            "title": "Only Link",
+            "main": "Preview body",
+            "url": {
+              "targetUrl": "https://example.org/"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

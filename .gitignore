@@ -1,0 +1,6 @@
+node_modules/
+smoke-out/
+downloads/
+*.local.json
+.DS_Store
+.jev/
